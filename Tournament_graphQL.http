@@ -1,0 +1,6 @@
+@Tournament_graphQL_HostAddress = http://localhost:5244
+
+GET {{Tournament_graphQL_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
